@@ -1,0 +1,16 @@
+{
+  "name": "estrutura-de-decisao",
+  "version": "1.0.0",
+  "description": "Recuperação final - estrutura-de-decisao",
+  "scripts": {
+    "test": "jest"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}

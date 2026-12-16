@@ -92,3 +92,25 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm install
       - run: npm test
+
+  recuperacao-final-estrutura-sequencial:
+    name: recuperacao-final-estrutura-sequencial
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recuperacao-final/estrutura-sequencial
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install
+      - run: npm test
+
+  recuperacao-final-estrutura-de-decisao:
+    name: recuperacao-final-estrutura-de-decisao
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recuperacao-final/estrutura-de-decisao
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install
+      - run: npm test
